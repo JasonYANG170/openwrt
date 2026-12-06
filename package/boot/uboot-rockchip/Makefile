@@ -379,6 +379,12 @@ endef
 
 # RK3588 boards
 
+define U-Boot/tspi-4m-rk3588
+  $(U-Boot/rk358x/Default)
+  NAME:=Taishan Pi 4M
+  BUILD_DEVICES:=lckfb_tspi-4m
+endef
+
 define U-Boot/nanopc-t6-rk3588
   $(U-Boot/rk358x/Default)
   NAME:=NanoPC T6
@@ -477,6 +483,7 @@ UBOOT_TARGETS := \
   nanopi-r76s-rk3576 \
   rock-4d-rk3576 \
   generic-rk3588 \
+  tspi-4m-rk3588 \
   nanopc-t6-rk3588 \
   rock-5-itx-rk3588 \
   rock5b-rk3588 \
