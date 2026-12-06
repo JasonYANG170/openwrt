@@ -240,6 +240,8 @@ define Device/lckfb_tspi-4m
   DEVICE_DTS_DIR := ../dts
   DEVICE_PACKAGES := blkdiscard block-mount kmod-ata-ahci kmod-drm-panthor \
 	kmod-drm-rockchip kmod-drm-rocket kmod-hwmon-pwmfan kmod-nvme \
+	kmod-sound-soc-es8328 kmod-sound-soc-rockchip-i2s-tdm \
+	kmod-sound-soc-simple-amplifier kmod-sound-soc-simple-card \
 	kmod-usb-storage audio-support video-support accel-support
 endef
 TARGET_DEVICES += lckfb_tspi-4m
