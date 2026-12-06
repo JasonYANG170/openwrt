@@ -9,9 +9,6 @@ regulators, serial console, MMC slots, Ethernet and boot ports.
 Link: https://wiki.lckfb.com/zh-hans/tspi-4-rk3588/
 Signed-off-by: Jason Yang <mail@yang17.top>
 
-diff --git a/arch/arm/dts/rk3588-tspi-4m-u-boot.dtsi b/arch/arm/dts/rk3588-tspi-4m-u-boot.dtsi
-new file mode 100644
-index 0000000..2e60f2d
 --- /dev/null
 +++ b/arch/arm/dts/rk3588-tspi-4m-u-boot.dtsi
 @@ -0,0 +1,8 @@
@@ -23,9 +20,6 @@ index 0000000..2e60f2d
 +	cap-mmc-highspeed;
 +	mmc-hs200-1_8v;
 +};
-diff --git a/configs/tspi-4m-rk3588_defconfig b/configs/tspi-4m-rk3588_defconfig
-new file mode 100644
-index 0000000..ea84c32
 --- /dev/null
 +++ b/configs/tspi-4m-rk3588_defconfig
 @@ -0,0 +1,99 @@
@@ -128,9 +122,6 @@ index 0000000..ea84c32
 +CONFIG_USB_GADGET_DOWNLOAD=y
 +CONFIG_USB_FUNCTION_ROCKUSB=y
 +CONFIG_ERRNO_STR=y
-diff --git a/dts/upstream/src/arm64/rockchip/rk3588-tspi-4m.dts b/dts/upstream/src/arm64/rockchip/rk3588-tspi-4m.dts
-new file mode 100644
-index 0000000..409874a
 --- /dev/null
 +++ b/dts/upstream/src/arm64/rockchip/rk3588-tspi-4m.dts
 @@ -0,0 +1,772 @@
